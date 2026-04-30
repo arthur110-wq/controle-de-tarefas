@@ -1,0 +1,7 @@
+-Descrição
+
+Permite ao atleta acompanhar e validar a execução da rotina diária (treino, alimentação e descanso), gerando um status automático de desempenho.
+
+-Objetivo
+
+Garantir consistência na rotina e identificar falhas rapidamente para correção.
