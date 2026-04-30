@@ -1,0 +1,44 @@
+Objetivo do Projeto
+
+-Criar uma rotina semanal para atleta de futebol
+-Organizar horários de treino, alimentação e descanso
+-Melhorar desempenho físico e mental
+-Manter disciplina e constância
+
+Funcionalidades Planejadas
+
+-Organização por dias da semana (segunda a sexta)
+-Divisão de horários (manhã, tarde e noite)
+-Planejamento de alimentação diária
+-Inclusão de treinos e recuperação
+-Espaço para lazer e descanso
+
+Prazo de Execução
+-5 diasgg
+
+Dia 1
+
+-Definir objetivo da rotina
+-Planejar horários principais
+-Estruturar dias da semana
+
+Dia 2
+
+-Definir alimentação diária
+-Organizar horários de refeições
+
+Dia 3
+
+-Planejar treinos (horários e tipo)
+-Ajustar intensidade dos treinos
+
+Dia 4
+
+-Incluir momentos de descanso e recuperação
+-Adicionar atividades de lazer
+
+Dia 5
+
+-Revisar rotina completa
+-Ajustar horários
+-Finalizar planejamento
